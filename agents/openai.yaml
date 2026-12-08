@@ -1,0 +1,5 @@
+interface:
+  display_name: "游戏开发协作 · Game Collaboration"
+  short_description: "Plan game work in Codex and delegate visuals to Antigravity"
+policy:
+  allow_implicit_invocation: false
